@@ -1,0 +1,1 @@
+# Amaliy-topshiriq-N-1-ni-topib-bitta-so-rovga-aylantirish
